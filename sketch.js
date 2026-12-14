@@ -13,6 +13,8 @@ let idxray;
 let headsetxray;
 
 let shadow;
+
+let a;
  
 
 async function setup() {
@@ -43,7 +45,22 @@ async function setup() {
 
   //rotate
   angleMode(DEGREES);
+
+  // Create an anchor tag that links to coingame.
+  // Open the link in a new tab-coingame.
+  // a means the gamelink
+  a = createA('project/coin.html', 'Game Design', '_blank');
+  a.position(width*0.63, height*0.05+220);
+
+  //set font color
+  a.style('color','#0F1734');
+  a.style('font-size','18');
+  a.style('text-decoration','none');
+  //hide the title
+  a.hide();
 }
+
+
 
 //scanner 
 function mask(){
@@ -167,8 +184,17 @@ function draw() {
   if(mouseX>100 && mouseY<300 && 
     mouseY>50 && mouseY <250){}
 
+  //to hide and show the title near controller
+  if(mouseX>width*0.63 &&
+    mouseX<width*0.63+260 &&
+    mouseY>height*0.05 &&
+    mouseY< height*0.05+260){
+    a.show();
+    }
+  else{
+    a.hide();
+  }
 }
-
 
 
 
@@ -176,3 +202,10 @@ function draw() {
 //noStroke();
 //fill(100);
 //text("X: " + mouseX + " Y: " + mouseY, mouseX + 5, mouseY + 30);
+
+//tutorial and reference
+//image: https://unsplash.com/
+//tutorial: 1.https://www.youtube.com/watch?v=qblxToPBY7Y&t=5s   
+//reference: I use a lot of reference from official website. https://p5js.org/reference/ For example, I used hide() and show() to control the visibility of the title on the homepage. I used if statements to check the mouse position and let to declare variables. I also used mask() to create a scanner effect that follows the mouse, and push() and pop() to control styles and transformations without affecting other elements on the canvas.
+// refernce: Chelsea Thompto portfolio website https://github.com/cthompto/portfolio-website/tree/main For HTML and CSS, I referred to a lot of the code from Chelsea's portfolio website on GitHub.
+//I am still working on the website, and so far, I've only added one game project page.
