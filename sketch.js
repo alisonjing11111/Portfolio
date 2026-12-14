@@ -68,7 +68,7 @@ function draw() {
   push();
   translate(width*0.7, height*0.1);
   rotate(-15);
-  image(mac,0,0,200,200);
+  image(mac,0,0,240,240);
   pop();
 
   push();
@@ -128,7 +128,7 @@ function draw() {
   push();
   translate(width*0.7, height*0.1);
   rotate(-15);
-  image(macxray,0,0,200,200);
+  image(macxray,0,0,240,240);
   pop();
 
   push();
