@@ -40,8 +40,56 @@ body {
   font-family: 'Roboto', sans-serif;
 }
 
+.workNew{
+  margin:0;
+  height:auto;
+  display:block;
+  text-align:center;
+}
 
+header{
+  text-align:center;
+  padding-top:40px;
+  padding-bottom:40px;
+}
 
+/* columns for project pictures, this part is from Chelsea's portfolio github */
+.mainCols {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.mainColA {
+  flex: 33.3%;
+}
+
+.mainColA img {
+  margin: auto;
+  max-width: 400px;
+  width: 100%;
+  padding: 0px;
+  border: none;
+}
+
+.imageholder{
+  max-width: 400px;
+  width: 75%;
+  display: block;
+  margin: auto;
+}
+
+.project-list h2{
+  margin: auto;
+  text-align: center;
+  font-size: 24px;
+  padding-bottom:100px;
+  padding-top:25px;
+}
+
+.project-list h2 a {
+  color: #0f1734;
+  text-decoration: none;
+}
 
 
 
