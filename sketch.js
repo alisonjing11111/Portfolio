@@ -56,7 +56,7 @@ function draw() {
   push();
   translate(width*0.4, height*0.02);
   rotate(15);
-  image(controller,0,0,200,200);
+  image(controller,0,0,240,240);
   pop();
 
   push();
@@ -116,7 +116,7 @@ function draw() {
   push();
   translate(width*0.4, height*0.02);
   rotate(15);
-  image(controllerxray,0,0,200,200);
+  image(controllerxray,0,0,240,240);
   pop();
 
   push();
